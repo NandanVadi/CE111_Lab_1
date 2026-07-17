@@ -1,0 +1,14 @@
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/bin/Debug/net10.0/CE111_Lab1_Program1
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/bin/Debug/net10.0/CE111_Lab1_Program1.deps.json
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/bin/Debug/net10.0/CE111_Lab1_Program1.runtimeconfig.json
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/bin/Debug/net10.0/CE111_Lab1_Program1.dll
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/bin/Debug/net10.0/CE111_Lab1_Program1.pdb
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/CE111_Lab1_Program1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/CE111_Lab1_Program1.AssemblyInfoInputs.cache
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/CE111_Lab1_Program1.AssemblyInfo.cs
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/CE111_Lab1_Program1.csproj.CoreCompileInputs.cache
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/CE111_Lab1_Program1.dll
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/refint/CE111_Lab1_Program1.dll
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/CE111_Lab1_Program1.pdb
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/CE111_Lab1_Program1.genruntimeconfig.cache
+/Users/nandanvadi/Desktop/CSharpLab1/CE111_Lab_1/CE111_Lab1_Program1/obj/Debug/net10.0/ref/CE111_Lab1_Program1.dll
